@@ -1,4 +1,4 @@
-package ArayList;
+package LinkedList;
 
 import java.util.Scanner;
 class Node{

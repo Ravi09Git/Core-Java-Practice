@@ -1,4 +1,4 @@
-package ArayList;
+package LinkedList;
 
 
 
